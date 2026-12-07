@@ -1,104 +1,85 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Asad Rajpoot | Personal Website</title>
-
-<meta name="description" content="Welcome to the official website of Asad Rajpoot. Explore my personal website, web development projects, skills and online work.">
-
-<meta name="keywords" content="Asad Rajpoot, Personal Website, Web Development">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Asad Rajpoot</title>
-
-<style>
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background: #101827;
-    color: white;
-    text-align: center;
-}
-
-header {
-    background: #080f1d;
-    padding: 25px;
-    color: #38bdf8;
-}
-
-nav a {
-    color: white;
-    margin: 10px;
-    text-decoration: none;
-}
-
-.hero {
-    padding: 100px 15px;
-}
-
-.hero h2 {
-    font-size: 38px;
-}
-
-.hero p {
-    color: #cbd5e1;
-    line-height: 1.8;
-}
-
-button {
-    background: #0ea5e9;
-    color: white;
-    padding: 14px 25px;
-    border: none;
-    border-radius: 8px;
-}
-
-section {
-    padding: 45px 15px;
-    background: #1e293b;
-}
-
-footer {
-    padding: 25px;
-    color: #94a3b8;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal website of Asad Rajpoot. Explore my journey, interests and learning in web development.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Asad Rajpoot | Personal Website</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#111a30;--gold:#f3c969;--gold2:#ffe6a3;--text:#f5f6fa;--muted:#aab4c8;--line:rgba(255,255,255,.11)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 10%,#1a2850 0,transparent 30%),var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;font-size:1.15rem;letter-spacing:.4px}.brand span{color:var(--gold)}
+    nav{display:flex;align-items:center;gap:26px;color:var(--muted);font-size:.93rem}nav a:hover{color:var(--gold)}
+    .actions{display:flex;gap:10px;align-items:center}.lang,.menu{border:1px solid var(--line);background:#17213a;color:var(--text);padding:9px 13px;border-radius:999px;cursor:pointer}.menu{display:none}
+    .hero{min-height:660px;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:50px;padding:85px 0}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--gold);font-size:.83rem;letter-spacing:2px;text-transform:uppercase;font-weight:700}
+    .dot{width:8px;height:8px;background:var(--gold);border-radius:50%;box-shadow:0 0 15px var(--gold)}
+    h1{font-size:clamp(3rem,7vw,5.8rem);line-height:1.04;letter-spacing:-3px;margin:22px 0}
+    h1 span{color:var(--gold)}.lead{max-width:610px;color:var(--muted);font-size:1.12rem}
+    .buttons{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-block;padding:13px 22px;border-radius:12px;font-weight:700;transition:.2s}
+    .primary{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#161a25}.secondary{border:1px solid var(--line);background:rgba(255,255,255,.04)}.btn:hover{transform:translateY(-3px)}
+    .portrait{width:min(340px,100%);aspect-ratio:1;border-radius:34px;margin:auto;display:grid;place-items:center;position:relative;background:linear-gradient(145deg,#26375f,#121a30 65%);border:1px solid rgba(243,201,105,.35);box-shadow:0 30px 80px rgba(0,0,0,.35);overflow:hidden}
+    .portrait:before,.portrait:after{content:"";position:absolute;border:1px solid rgba(243,201,105,.2);border-radius:50%;width:270px;height:270px}.portrait:after{width:350px;height:350px}
+    .monogram{font-size:6rem;font-weight:900;letter-spacing:-8px;color:var(--gold);text-shadow:0 10px 40px #0008;z-index:1}
+    .orbit{position:absolute;bottom:24px;color:var(--muted);font-size:.8rem;letter-spacing:3px;z-index:1}
+    section{padding:78px 0}.section-head{margin-bottom:32px}.kicker{color:var(--gold);font-size:.78rem;letter-spacing:2px;text-transform:uppercase;font-weight:700}
+    h2{font-size:clamp(2rem,4vw,3rem);margin:8px 0 12px;letter-spacing:-1px}.sub{color:var(--muted);max-width:650px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(145deg,rgba(22,33,58,.9),rgba(15,23,42,.9));border:1px solid var(--line);border-radius:20px;padding:26px}
+    .card .icon{font-size:1.6rem}.card h3{margin:14px 0 7px}.card p{margin:0;color:var(--muted);font-size:.95rem}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.quote{padding:30px;border-left:3px solid var(--gold);background:rgba(255,255,255,.035);border-radius:0 18px 18px 0;color:var(--muted)}
+    .contact{background:linear-gradient(120deg,rgba(243,201,105,.10),rgba(27,42,76,.5));border:1px solid var(--line);border-radius:26px;padding:clamp(25px,5vw,55px);display:flex;align-items:center;justify-content:space-between;gap:25px}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    [dir="rtl"] body{text-align:right}[dir="rtl"] .eyebrow{letter-spacing:0}[dir="rtl"] h1{letter-spacing:0}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center;padding:65px 0}.lead{margin:auto}.buttons{justify-content:center}.portrait{width:260px;grid-row:1}.cards{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}.contact{display:block;text-align:center}.contact .buttons{justify-content:center}nav{display:none;position:absolute;top:76px;left:0;right:0;background:#0f172a;padding:20px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.hero{min-height:auto}section{padding:60px 0}}
+  </style>
 </head>
-
 <body>
-
-<header>
-<h1>Asad Rajpoot</h1>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#contact">Contact</a>
-</nav>
-</header>
-
-<div class="hero" id="home">
-<h2>Welcome to My Website</h2>
-<p>
-Hello! I am Asad Rajpoot.<br>
-I am learning Web Development.<br>
-Welcome to my personal website!
-</p>
-<button>Explore More</button>
-</div>
-
-<section id="about">
-<h2>About Me</h2>
-<p>I am a student and future Web Developer.</p>
-</section>
-
-<section id="contact">
-<h2>Contact Me</h2>
-<p>Welcome to my personal website.</p>
-</section>
-
-<footer>
-© 2026 Asad Rajpoot
-</footer>
-
+<header><div class="wrap nav">
+  <a class="brand" href="#home">ASAD<span>.</span></a>
+  <nav id="nav"><a href="#home" data-en="Home" data-ur="ہوم">Home</a><a href="#about" data-en="About" data-ur="تعارف">About</a><a href="#journey" data-en="My Journey" data-ur="میرا سفر">My Journey</a><a href="#contact" data-en="Contact" data-ur="رابطہ">Contact</a></nav>
+  <div class="actions"><button class="lang" id="langBtn" type="button">اردو</button><button class="menu" id="menuBtn" type="button" aria-label="Open menu">☰</button></div>
+</div></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow"><span class="dot"></span><span data-en="WELCOME TO MY WEBSITE" data-ur="میری ویب سائٹ پر خوش آمدید">WELCOME TO MY WEBSITE</span></div>
+      <h1><span data-en="Hello, I'm" data-ur="السلام علیکم، میں ہوں">Hello, I'm</span><br><span>Asad Rajpoot</span></h1>
+      <p class="lead" data-en="A student with a passion for learning, technology and building a better future. This is my personal space on the web." data-ur="میں ایک طالب علم ہوں اور سیکھنے، ٹیکنالوجی اور بہتر مستقبل بنانے میں دلچسپی رکھتا ہوں۔ یہ انٹرنیٹ پر میری ذاتی ویب سائٹ ہے۔">A student with a passion for learning, technology and building a better future. This is my personal space on the web.</p>
+      <div class="buttons"><a class="btn primary" href="#about" data-en="Discover More" data-ur="مزید جانیں">Discover More</a><a class="btn secondary" href="#contact" data-en="Contact Me" data-ur="رابطہ کریں">Contact Me</a></div>
+    </div>
+    <div class="portrait" aria-label="AR monogram design"><div class="monogram">AR</div><div class="orbit">ASAD RAJPOOT</div></div>
+  </div>
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div class="kicker" data-en="A LITTLE ABOUT ME" data-ur="میرے بارے میں">A LITTLE ABOUT ME</div><h2 data-en="Curious mind. Bright future." data-ur="سیکھنے کا شوق، روشن مستقبل۔">Curious mind. Bright future.</h2></div>
+    <div class="about-grid"><p class="sub" data-en="I believe every big achievement begins with a small step. I am learning new things, exploring the world of computers and improving my skills one day at a time." data-ur="میرا یقین ہے کہ ہر بڑی کامیابی ایک چھوٹے قدم سے شروع ہوتی ہے۔ میں نئی چیزیں سیکھ رہا ہوں، کمپیوٹر کی دنیا کو سمجھ رہا ہوں اور روزانہ اپنی صلاحیتوں کو بہتر بنا رہا ہوں۔">I believe every big achievement begins with a small step. I am learning new things, exploring the world of computers and improving my skills one day at a time.</p><div class="quote" data-en="“Keep learning, stay focused, and let your progress speak for itself.”" data-ur="”سیکھتے رہیں، توجہ قائم رکھیں، اور اپنی محنت کو کامیابی میں بدلیں۔“">“Keep learning, stay focused, and let your progress speak for itself.”</div></div>
+  </div></section>
+  <section id="journey"><div class="wrap">
+    <div class="section-head"><div class="kicker" data-en="WHAT I'M EXPLORING" data-ur="میری دلچسپیاں">WHAT I'M EXPLORING</div><h2 data-en="My learning journey" data-ur="میرا سیکھنے کا سفر">My learning journey</h2><p class="sub" data-en="A few things I enjoy learning about and working towards." data-ur="چند چیزیں جنہیں سیکھنے اور بہتر بنانے میں میری دلچسپی ہے۔">A few things I enjoy learning about and working towards.</p></div>
+    <div class="cards">
+      <article class="card"><div class="icon">💻</div><h3 data-en="Web Development" data-ur="ویب ڈویلپمنٹ">Web Development</h3><p data-en="Learning HTML, CSS and how websites are created." data-ur="HTML، CSS اور ویب سائٹس بنانا سیکھ رہا ہوں۔">Learning HTML, CSS and how websites are created.</p></article>
+      <article class="card"><div class="icon">🚀</div><h3 data-en="Technology" data-ur="ٹیکنالوجی">Technology</h3><p data-en="Exploring computers, useful digital tools and new ideas." data-ur="کمپیوٹر، مفید ڈیجیٹل ٹولز اور نئے خیالات کو سمجھنا۔">Exploring computers, useful digital tools and new ideas.</p></article>
+      <article class="card"><div class="icon">🎯</div><h3 data-en="Personal Growth" data-ur="ذاتی ترقی">Personal Growth</h3><p data-en="Building good habits, confidence and knowledge step by step." data-ur="اچھی عادتیں، اعتماد اور علم آہستہ آہستہ بڑھانا۔">Building good habits, confidence and knowledge step by step.</p></article>
+    </div>
+  </div></section>
+  <section id="contact"><div class="wrap"><div class="contact"><div><div class="kicker" data-en="LET'S CONNECT" data-ur="رابطے میں رہیں">LET'S CONNECT</div><h2 data-en="Have a question?" data-ur="کوئی سوال ہے؟">Have a question?</h2><p class="sub" data-en="Thank you for visiting my website. You can add your email and social links here." data-ur="میری ویب سائٹ دیکھنے کا شکریہ۔ یہاں اپنا ای میل اور سوشل میڈیا لنکس شامل کیے جا سکتے ہیں۔">Thank you for visiting my website. You can add your email and social links here.</p></div><a class="btn primary" href="mailto:YOUR-EMAIL@example.com" data-en="Email Me" data-ur="ای میل کریں">Email Me</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Asad Rajpoot. <span data-en="All rights reserved." data-ur="تمام حقوق محفوظ ہیں۔">All rights reserved.</span></span><span data-en="Made with curiosity and care." data-ur="شوق اور محنت سے بنایا گیا۔">Made with curiosity and care.</span></div></footer>
+<script>
+  const btn=document.getElementById('langBtn'), nav=document.getElementById('nav');
+  let language='en';
+  btn.addEventListener('click',()=>{
+    language=language==='en'?'ur':'en';
+    document.documentElement.lang=language;
+    document.documentElement.dir=language==='ur'?'rtl':'ltr';
+    document.querySelectorAll('[data-en]').forEach(el=>el.textContent=el.dataset[language]);
+    btn.textContent=language==='en'?'اردو':'English';
+  });
+  document.getElementById('menuBtn').addEventListener('click',()=>nav.classList.toggle('open'));
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
 </body>
 </html>
