@@ -5,13 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="The personal website of Asad Rajpoot. Explore my interests, learning journey and web development projects.">
   <meta name="theme-color" content="#0b1020">
+  <meta name="application-name" content="Asad Rajpoot">
+  <meta property="og:site_name" content="Asad Rajpoot">
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
   <title>Asad Rajpoot | Personal Website</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .brand { display:inline-flex; align-items:center; gap:10px; text-decoration:none; }
+    .brand-logo { width:48px; height:48px; object-fit:contain; border-radius:50%; }
+    .brand-name { font-weight:800; letter-spacing:.3px; }
+    @media (max-width:600px) { .brand-logo { width:40px; height:40px; } }
+  </style>
   <script src="script.js" defer></script>
 </head>
 <body>
 <header class="site-header"><div class="container nav-wrap">
-  <a class="brand" href="index.html">ASAD<span>.</span></a>
+  <a class="brand" href="index.html" aria-label="Asad Rajpoot home"><img class="brand-logo" src="logo.png" alt="Asad Rajpoot logo"><span class="brand-name">Asad Rajpoot</span></a>
   <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
   <nav class="main-nav" id="mainNav">
     <a href="index.html" data-en="Home" data-ur="ہوم">Home</a>
