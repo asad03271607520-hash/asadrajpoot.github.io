@@ -1,2 +1,2 @@
-# Asadrajpoot.github.io
+# Asadrajpoot.personal.io
 Personal Website of Asad Rajpoot
